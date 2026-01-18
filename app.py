@@ -5,7 +5,7 @@ from flask import Flask, render_template, request, redirect, url_for, session
 app = Flask(__name__)
 app.secret_key = 'quiz_pro_vibrant'
 
-# --- CONFIGURARE ---
+
 JOC_INCEPUT = False
 intrebari_curente = []
 
@@ -23,7 +23,7 @@ def init_db():
 
 init_db()
 
-# --- BAZA DE DATE ÎNTREBĂRI ---
+#  BAZA DE DATE ÎNTREBĂRI
 pool_categorii = {
     "Geografie": [
         {"text": "Care este, oficial, cel mai înalt vârf muntos de pe suprafața Pământului?",
@@ -250,11 +250,10 @@ def admin_start():
         q_noua = selectie[i].copy()
         q_noua['id'] = i
 
-        # --- AICI ESTE PARTEA NOUĂ PENTRU AMESTECAREA RĂSPUNSURILOR ---
-        # Facem o copie a listei de opțiuni și o amestecăm
+     
         q_noua['optiuni'] = q_noua['optiuni'].copy()
         random.shuffle(q_noua['optiuni'])
-        # -------------------------------------------------------------
+      
 
         intrebari_curente.append(q_noua)
 
@@ -333,4 +332,5 @@ def result():
 
 
 if __name__ == '__main__':
+
     app.run(host='0.0.0.0', port=5000, debug=True)
