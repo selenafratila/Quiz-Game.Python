@@ -3,8 +3,7 @@ Quiz General is a dynamic, multiplayer trivia platform built with Python. It all
 
 ## Key Features
 IP-Based Multiplayer: Players can easily join the lobby by connecting to the server's IP address. No complex setup required for participants.
-
-<img width="1440" height="900" alt="Screenshot 2026-05-02 203517" src="https://github.com/user-attachments/assets/a5704029-aba4-473c-b66b-93244ff64e94" />
+<img width="1314" height="743" alt="Screenshot_2-5-2026_202913_192 168 1 7" src="https://github.com/user-attachments/assets/d612036d-e75f-4b28-bf4a-6db9df4d635c" />
 
 Host Control (Server-Side): The host has full control over the session, including starting the game and selecting the specific knowledge domain (History, Geography, Science, etc.).
 
@@ -16,6 +15,7 @@ Live Leaderboard: Real-time updates! A live ranking is displayed after every sin
 <img width="1440" height="900" alt="Screenshot 2026-05-02 203307" src="https://github.com/user-attachments/assets/fffcfe5f-7533-41e9-a7c3-23291f588f04" />
 Localized Content: The entire interface and question database are in Romanian, making it perfect for local audiences.
 
+<img width="1440" height="900" alt="Screenshot 2026-05-02 203517" src="https://github.com/user-attachments/assets/a5704029-aba4-473c-b66b-93244ff64e94" />
 
 ## How it Works (Technical Overview)
 The game utilizes a Client-Server architecture via Python's networking capabilities:
